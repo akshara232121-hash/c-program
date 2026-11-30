@@ -1,32 +1,74 @@
-Computer Network Connectivity Analyzer
+#  Computer Network Connectivity Analyzer
 
-1. Introduction
+INTRODUCTION
+  Computer Network Connectivity Analyzer is a C language-based project that checks whether all computers in a network are     connected or not.
 
-This is a C language project that checks the connectivity of computers in a network using graph concepts.
+This project uses Graph Data Structure and graph traversal algorithms to analyze network connectivity.
 
-2. Technologies Used
+## Objectives
+- To represent computer connections using a Graph.
+- To implement BFS and DFS algorithms.
+- To check whether the network is fully connected or disconnected.
 
-- C Programming
-- GCC Compiler
-- VS Code
+## 🛠️ Technologies Used
+- C Programming Language
+- Graph Data Structure
+- Adjacency Matrix
+- BFS (Breadth First Search)
+- DFS (Depth First Search)
 
-3. Features
-
+## ⚙️ Features
 - Takes the number of computers as input.
-- Takes connections between computers.
-- Performs BFS and DFS traversal.
+- Takes network connections as input.
+- Displays the Adjacency Matrix.
+- Performs BFS Traversal.
+- Performs DFS Traversal.
 - Checks network connectivity.
 
-4. How to Run
+## 🔍 Algorithms Used
 
-Compile the program:
+### 1. BFS (Breadth First Search)
+BFS visits graph nodes level by level using a Queue.
 
-gcc computerana.c -o computerana
+### 2. DFS (Depth First Search)
+DFS explores nodes deeply before backtracking using Recursion.
 
-Run the program:
+### 3. Connectivity Check
+Checks whether all computers are reachable from the starting computer.
 
-./computerana
+## ▶️ How to Run
 
-5. Conclusion
+1. Download or clone this repository.
+2. Open the project in VS Code.
+3. Open the terminal.
+4. Compile the program
 
-This project helps in understanding graph data structures, BFS, DFS, and computer network connectivity using C programming.
+## 📊 Sample Output
+
+```text
+===== Computer Network Connectivity Analyzer =====
+
+Enter number of computers: 4
+Enter number of connections: 3
+
+Enter connections (u v):
+0 1
+1 2
+2 3
+
+BFS Traversal: 0 1 2 3
+
+DFS Traversal: 0 1 2 3
+
+Network Status: Fully Connected
+```
+
+##  Learning Outcomes
+- Understanding Graph Data Structure.
+- Learning BFS and DFS traversal.
+- Understanding Adjacency Matrix.
+- Implementing connectivity checking in C.
+
+## Author
+Akshara Sharma
+
